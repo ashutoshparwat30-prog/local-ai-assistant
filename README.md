@@ -181,11 +181,14 @@ GET| "/chat"| Open chatbot interface
 
 ## Project Screenshots
 
-### AI Chatbot Interface
+### AI Chatbot
 ![AI Chatbot](screenshots/chatbot.png)
 
-### CRUD API Documentation
+### CRUD API
 ![CRUD API](screenshots/crud.png)
+
+### AI Ask Endpoint
+![AI Ask](screenshots/post_ai_ask.png)
 
 
 🔮 Future Improvements
