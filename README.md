@@ -68,15 +68,25 @@ The Notes Management API supports creating, reading, updating, and deleting note
 
 local-ai-assistant/
 │
+
 ├── static/
 │   └── index.html
+
 │
+
 ├── main.py
+
 ├── database.py
+
 ├── models.py
+
 ├── schemas.py
+
 ├── requirements.txt
+
 ├── .gitignore
+
+
 ├── README.md
 │
 └── screenshots/
@@ -142,14 +152,23 @@ Swagger API Docs| http://127.0.0.1:8000/docs
 🔗 API Endpoints
 
 Method| Endpoint| Description
+
 GET| "/"| Check API status
+
 POST| "/notes/"| Create a note
+
 GET| "/notes/"| Get all notes
+
 GET| "/notes/{note_id}"| Get a specific note
+
 PUT| "/notes/{note_id}"| Update a note
+
 DELETE| "/notes/{note_id}"| Delete a note
+
 POST| "/ai/ask"| Ask the AI chatbot
+
 GET| "/history/"| Retrieve AI chat history
+
 GET| "/chat"| Open chatbot interface
 
 ---
@@ -157,10 +176,15 @@ GET| "/chat"| Open chatbot interface
 🔮 Future Improvements
 
 - User authentication and authorization.
+
 - Better chatbot conversation management.
+
 - Improved responsive user interface.
+
 - Support for multiple local AI models.
+
 - Chat history management.
+
 - Cloud deployment and remote access.
 
 ---
