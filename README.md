@@ -37,13 +37,21 @@ The application provides an API backend, a chatbot interface, and database integ
 🛠️ Technologies Used
 
 Technology| Purpose
+
 Python| Backend programming
+
 FastAPI| REST API development
+
 Ollama| Local AI inference
+
 Qwen 2.5 (0.5B)| Language model
+
 SQLite| Database
+
 SQLAlchemy| Database ORM
+
 HTML, CSS, JavaScript| Chat interface
+
 Uvicorn| ASGI server
 
 ---
@@ -70,9 +78,7 @@ local-ai-assistant/
 │
 
 ├── static/
-│   └── index.html
-
-│
+   └── index.html
 
 ├── main.py
 
