@@ -130,8 +130,11 @@ uvicorn main:app --reload
 🌐 Access the Application
 
 Interface| URL
+
 API Home| http://127.0.0.1:8000/
+
 Chatbot| http://127.0.0.1:8000/chat
+
 Swagger API Docs| http://127.0.0.1:8000/docs
 
 ---
