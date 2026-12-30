@@ -179,6 +179,15 @@ GET| "/chat"| Open chatbot interface
 
 ---
 
+## Project Screenshots
+
+### AI Chatbot Interface
+![AI Chatbot](screenshots/chatbot.png)
+
+### CRUD API Documentation
+![CRUD API](screenshots/crud.png)
+
+
 🔮 Future Improvements
 
 - User authentication and authorization.
