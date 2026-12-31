@@ -83,7 +83,7 @@ local-ai-assistant/
 │
 └── screenshots/
     ├── chatbot.png
-    └── crud.png
+    └── crud.png and AI/ask.png
 
 ---
 
