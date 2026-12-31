@@ -56,21 +56,7 @@ Uvicorn| ASGI server
 
 ---
 
-📸 Project Screenshots
 
-1. AI Chatbot Interface
-
-The chatbot allows users to ask questions and receive responses from the locally running AI model.
-
-"AI Chatbot Screenshot" (screenshots/chatbot.png)
-
-2. CRUD Operations
-
-The Notes Management API supports creating, reading, updating, and deleting notes.
-
-"CRUD Operations Screenshot" (screenshots/crud.png)
-
----
 
 📂 Project Structure
 
@@ -190,6 +176,7 @@ GET| "/chat"| Open chatbot interface
 ### AI Ask Endpoint
 ![AI Ask](screenshots/post_ai_ask.png)
 
+___
 
 🔮 Future Improvements
 
